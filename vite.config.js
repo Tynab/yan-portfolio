@@ -14,5 +14,7 @@ export default defineConfig({
     globals: true,
     environment: "jsdom",
     setupFiles: "./src/setupTests.js",
+    // Chỉ test unit trong src/; test end-to-end (e2e/) chạy bằng Playwright.
+    include: ["src/**/*.test.{js,jsx}"],
   },
 });

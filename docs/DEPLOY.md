@@ -138,7 +138,7 @@ Repo đã ở trạng thái không còn Docker/Worker. Các thao tác **thủ c�
 - `build/` có `index.html`, `assets/`, `skills/`, `icons/`, `favicon.ico`, `og-image.png`, `manifest.json`, `robots.txt`.
 - `index.html` chỉ chứa canonical/OG apex; không còn `portfolio.yamiannephilim.com`.
 - `public/og-image.png` hiển thị `yamiannephilim.com` (template `assets-src/og-image.html`).
-- `src/seo.test.js` xanh; `npm test` chạy 6 file: App, theme, Main, Header, Tooltip, seo.
+- `src/seo.test.js` xanh; `npm test` chạy toàn bộ test unit trong `src/` (App, theme, Main, Header, Tooltip, IconifyIcon, legacyHashRoute, seo, portfolio, siteIcons); job CI `E2E & a11y (Playwright)` xanh.
 - Không có `_headers`, `_redirects`, `404.html` trong `public/` (Pages SPA fallback mặc định; thêm `404.html` sẽ phá fallback — BrowserRouter cần fallback này để mở thẳng `/projects`).
 - Không có service worker.
 - Icon skill vẫn dùng `?v=skillAssetVersion`; bump khi đổi ảnh.

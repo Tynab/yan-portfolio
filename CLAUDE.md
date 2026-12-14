@@ -32,12 +32,13 @@ npm run lint                                # ESLint (flat config) over src, con
 npm run format:check                        # Prettier check (CI runs it); npm run format rewrites
 npm test                                    # vitest run — single run
 npm run test:watch                          # vitest in watch mode
+npm run test:e2e                            # Playwright e2e + axe on the built site (needs npm run build and npx playwright install chromium)
 npm run build                               # vite build -> build/
 npm run preview                             # serve the production build locally
 python3 scripts/generate-icons.py <photo>   # regenerate public/icons/* + public/favicon.ico (needs Pillow)
 ```
 
-There is no `deploy` script and no `npm start`. `npm test` picks up every `*.test.{js,jsx}` (App, theme, Main router, Header, Tooltip, IconifyIcon, legacyHashRoute, seo, and the portfolio data-integrity test) — UI coverage is still thin, so a green run is not proof a UI change works. If `npm ls` reports invalid/extraneous packages, `node_modules` is stale versus the lockfile: run `npm ci` before trusting lint/test/dev results.
+There is no `deploy` script and no `npm start`. `npm test` picks up every `*.test.{js,jsx}` (App, theme, Main router, Header, Tooltip, IconifyIcon, legacyHashRoute, seo, and the portfolio data-integrity test) — UI coverage is still thin, so a green run is not proof a UI change works. Vitest only picks up `src/**`; browser-level checks live in [e2e/](e2e) (Playwright, [playwright.config.mjs](playwright.config.mjs)): every route opens directly with its h1 and canonical, the legacy `/#/...` redirect, the nested-path 404 with noindex, Iconify icons render, and an axe WCAG 2 A/AA scan per route (`color-contrast` disabled because #7F8DAA is the owner's colour). They run in the non-required CI job `E2E & a11y (Playwright)`, which blocks all non-localhost requests. If `npm ls` reports invalid/extraneous packages, `node_modules` is stale versus the lockfile: run `npm ci` before trusting lint/test/dev results.
 
 ## Deployment
 

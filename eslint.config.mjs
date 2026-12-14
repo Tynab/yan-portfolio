@@ -35,7 +35,7 @@ export default [
   },
   {
     // File cấu hình và script chạy bằng Node (cú pháp ES module).
-    files: ["*.{js,mjs}", "scripts/**/*.mjs"],
+    files: ["*.{js,mjs}", "scripts/**/*.mjs", "e2e/**/*.js"],
     languageOptions: { sourceType: "module", globals: { ...globals.node } },
   },
   {

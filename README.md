@@ -15,7 +15,7 @@ YAN Portfolio là trang portfolio cá nhân của **Nguyễn Đặng Trường A
 - Tooltip tự viết trong `src/components/tooltip` (portal ra `<body>`, hiện khi hover hoặc focus bàn phím, đóng bằng Escape, gắn `role="tooltip"` + `aria-describedby`); không dùng thư viện UI.
 - Icon mạng xã hội và nút lên đầu trang là SVG inline trong `src/components/icons` (path giữ nguyên từ Font Awesome Free 6.4.2, icon theo giấy phép CC BY 4.0), không nạp font icon từ CDN. Icon Iconify (ngôn ngữ của repo, trang luyện tập/chứng chỉ) là dữ liệu SVG sinh sẵn bởi `scripts/generate-iconify-icons.mjs`, vẽ bằng `IconifyIcon` — không còn script Iconify từ CDN.
 - `react-helmet-async` (`HelmetProvider`): `SeoHeader` đặt `<title>` mặc định và JSON-LD Person; mỗi trang đặt `<title>` riêng qua `src/components/seoHeader/PageTitle.jsx`.
-- `Vitest` 5 + `@testing-library/react` + `jsdom` cho test; ESLint 9 flat config (`eslint.config.mjs`), Prettier 3 (`.prettierrc.json`, kiểm tra trong CI). Node theo `engines`: `^22.13.0 || >=24.0.0`.
+- `Vitest` 5 + `@testing-library/react` + `jsdom` cho test; ESLint 9 flat config (`eslint.config.mjs`), Prettier 3 (`.prettierrc.json`, kiểm tra trong CI). Playwright + `@axe-core/playwright` cho test end-to-end và accessibility trong `e2e/` (job CI riêng `E2E & a11y (Playwright)`). Node theo `engines`: `^22.13.0 || >=24.0.0`.
 
 Toàn bộ component đã chuyển thành **function component** (không còn class component).
 
@@ -25,6 +25,8 @@ Toàn bộ component đã chuyển thành **function component** (không còn cl
 index.html                     # Entry HTML của Vite (nằm ở repo root, không phải public/)
 vite.config.js                 # Cấu hình Vite: base "/", outDir "build", Vitest
 eslint.config.mjs              # ESLint 9 flat config
+playwright.config.mjs          # Playwright: chạy e2e/ trên vite preview của build/
+e2e/site.spec.js               # Test end-to-end + quét axe cho từng route
 src/
   index.jsx                     # Entry point: applyTheme(chosenTheme), HelmetProvider, createRoot(...).render
   App.jsx                       # Root app: truyền chosenTheme xuống Main
@@ -99,6 +101,7 @@ npm run lint           # ESLint trên src, file cấu hình và scripts
 npm run format:check   # Kiểm tra Prettier (CI chạy bước này); npm run format để sửa
 npm test               # vitest run — chạy test một lần
 npm run test:watch     # vitest ở chế độ watch
+npm run test:e2e       # Playwright + axe trên bản build (cần npm run build và npx playwright install chromium)
 npm run build          # vite build -> thư mục build/
 npm run preview        # Preview bản build production cục bộ
 ```

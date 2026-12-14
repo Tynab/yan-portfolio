@@ -1,5 +1,5 @@
 # Tóm tắt: CI cho mọi push (main/develop) và pull request — kiểm tra asset, lint, format, test và build site
-# trên Node 22 (job chính), thêm test + build trên Node 24. Action ghim theo commit SHA (Dependabot cập nhật)
+# trên Node 22 (job chính), thêm test + build trên Node 24 và test end-to-end + axe bằng Playwright. Action ghim theo commit SHA (Dependabot cập nhật)
 # để tag bị dời không đổi được code chạy.
 # Đây là check bắt buộc trên main trước khi Cloudflare Pages deploy; workflow KHÔNG có secret và
 # chỉ chạy trên runner GitHub-hosted, nên an toàn với PR từ fork.
@@ -88,3 +88,46 @@ jobs:
 
       - name: Build
         run: npm run build
+
+  # Test end-to-end + quét axe (WCAG 2 A/AA) trên bản build thật qua `vite preview` (xem e2e/ và playwright.config.mjs).
+  # Không phải check bắt buộc; lỗi thì tải report Playwright ở mục Artifacts của lần chạy.
+  e2e:
+    name: E2E & a11y (Playwright)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HUSKY: "0"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          lfs: false
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright report
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7

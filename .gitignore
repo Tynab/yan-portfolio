@@ -129,3 +129,7 @@ dist
 
 # Python cache (scripts/generate-icons.py)
 __pycache__/
+
+# Playwright
+/test-results/
+/playwright-report/
