@@ -147,11 +147,10 @@ Repo đã ở trạng thái không còn Docker/Worker. Các thao tác **thủ c�
 
 - Pages dùng cache mặc định của Cloudflare; không port các header `immutable` của nginx sang `_headers` khi chưa có nhu cầu đo được.
 - Vẫn phải bump `skillAssetVersion` khi ghi đè ảnh skill cùng tên.
-- Không đặt CSP nghiêm khi còn AdSense/gtag/Iconify inline.
+- Không còn script bên thứ ba hay script inline trong `index.html`; nếu thêm CSP phải kiểm thử trên preview (React dùng `style` inline, Helmet chèn JSON-LD).
 - `_headers`/`_redirects` chỉ thêm khi có kiểm thử cụ thể; không thêm catch-all 200 rewrite.
 
-## 10. AdSense/gtag
+## 10. Quảng cáo
 
-- `index.html` nạp AdSense `ca-pub-8856447829714090` và gtag `AW-825508380`.
-- `public/ads.txt` khai báo publisher `pub-8856447829714090` để `/ads.txt` trả text/plain thay vì SPA HTML. Cập nhật file này nếu publisher ID thay đổi.
-- Sau mỗi cutover, xác nhận cả hai script tải được trên apex và `/ads.txt` trả đúng nội dung.
+- Site không còn quảng cáo hay theo dõi: AdSense, gtag Google Ads và `public/ads.txt` đã được gỡ.
+- Nếu bật lại AdSense, phải thêm lại `public/ads.txt` (để `/ads.txt` trả text/plain thay vì SPA HTML) và cập nhật `src/seo.test.js`, vốn đang chặn script quảng cáo quay lại.

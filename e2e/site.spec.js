@@ -6,7 +6,7 @@ import AxeBuilder from "@axe-core/playwright";
 const SITE = "https://yamiannephilim.com";
 const ROUTES = ["/", "/certifications", "/experience", "/projects", "/contact"];
 
-// Mỗi trang: chặn mọi request ra ngoài localhost (AdSense, gtag, avatar GitHub...) để test không phụ thuộc mạng,
+// Mỗi trang: chặn mọi request ra ngoài localhost (avatar GitHub, API bên ngoài...) để test không phụ thuộc mạng,
 // và gom lỗi JavaScript uncaught để cuối test kiểm tra là không có lỗi nào.
 const test = base.extend({
   page: async ({ page }, use) => {
