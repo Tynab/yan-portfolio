@@ -34,8 +34,8 @@ export default [
     languageOptions: { globals: { ...globals.vitest, ...globals.node } },
   },
   {
-    // File cấu hình chạy bằng Node (cú pháp ES module).
-    files: ["*.{js,mjs}"],
+    // File cấu hình và script chạy bằng Node (cú pháp ES module).
+    files: ["*.{js,mjs}", "scripts/**/*.mjs"],
     languageOptions: { sourceType: "module", globals: { ...globals.node } },
   },
   {

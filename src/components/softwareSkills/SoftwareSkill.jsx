@@ -20,7 +20,7 @@ function SoftwareSkill({ logos = [] }) {
                   id={toDomId("software-skill", logo.skillName)}
                   content={logo.skillName}
                 >
-                  {/* Wrapper ổn định (Iconify thay thế <span class="iconify"> bằng <svg>), focus được bằng Tab để
+                  {/* Wrapper ổn định, focus được bằng Tab để
                       người dùng bàn phím cũng xem được tooltip; role="img" + aria-label là tên truy cập của icon. */}
                   <span
                     className="software-skill-icon"
@@ -28,16 +28,7 @@ function SoftwareSkill({ logos = [] }) {
                     role="img"
                     aria-label={logo.skillName}
                   >
-                    {logo.fontAwesomeClassname && (
-                      <span
-                        className="iconify"
-                        data-icon={logo.fontAwesomeClassname}
-                        style={logo.style}
-                        data-inline="false"
-                        aria-hidden="true"
-                      ></span>
-                    )}
-                    {!logo.fontAwesomeClassname && logo.imageSrc && (
+                    {logo.imageSrc && (
                       <img
                         className="skill-image"
                         style={logo.style}

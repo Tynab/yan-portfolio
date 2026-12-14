@@ -2,6 +2,8 @@ import React, { useId } from "react";
 import "./ProjectLanguages.css";
 import Tooltip from "../tooltip/Tooltip";
 import { toDomId } from "../../utils/domId";
+import IconifyIcon from "../iconifyIcon/IconifyIcon";
+import languageIcons from "../iconifyIcon/projectLanguageIcons";
 
 // Tóm tắt: Hiển thị icon ngôn ngữ/công nghệ của từng repository.
 function ProjectLanguages({ logos = [] }) {
@@ -21,11 +23,7 @@ function ProjectLanguages({ logos = [] }) {
                 content={logo.name}
               >
                 <li className="software-skill-inline-languages">
-                  <span
-                    className="iconify"
-                    data-icon={logo.iconifyClass}
-                    data-inline="false"
-                  ></span>
+                  <IconifyIcon icon={logo.iconifyClass} data={languageIcons} />
                 </li>
               </Tooltip>
             );

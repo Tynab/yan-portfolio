@@ -2,6 +2,8 @@ import React from "react";
 import "./CompetitiveSites.css";
 import Tooltip from "../tooltip/Tooltip";
 import { toDomId } from "../../utils/domId";
+import IconifyIcon from "../iconifyIcon/IconifyIcon";
+import siteIcons from "../iconifyIcon/competitiveSiteIcons";
 
 // Tóm tắt: Render các hồ sơ luyện tập/chứng chỉ online trong trang Certifications.
 function CompetitiveSites({ logos = [] }) {
@@ -22,13 +24,11 @@ function CompetitiveSites({ logos = [] }) {
                   rel="noopener noreferrer"
                   aria-label={logo.siteName}
                 >
-                  <span
-                    aria-hidden="true"
-                    className="iconify"
-                    data-icon={logo.iconifyClassname}
+                  <IconifyIcon
+                    icon={logo.iconifyClassname}
+                    data={siteIcons}
                     style={logo.style}
-                    data-inline="false"
-                  ></span>
+                  />
                 </a>
               </Tooltip>
             </li>
