@@ -6,8 +6,8 @@ import { settings } from "../portfolio.js";
 // Mỗi trang là một chunk riêng: vào Home không phải tải SVG/ảnh của các trang khác.
 const Home = lazy(() => import("../pages/home/HomeComponent"));
 const Splash = lazy(() => import("../pages/splash/Splash"));
-const Certifications = lazy(() =>
-  import("../pages/certifications/CertificationsPage")
+const Certifications = lazy(
+  () => import("../pages/certifications/CertificationsPage")
 );
 const Experience = lazy(() => import("../pages/experience/Experience"));
 const Contact = lazy(() => import("../pages/contact/ContactComponent"));

@@ -1,288 +1,288 @@
 {
-    "data": [
+  "data": [
+    {
+      "id": "R_kgDOG_vYHA",
+      "name": "RAG Agent Platform",
+      "createdAt": "2025-02-10",
+      "url": "https://github.com/Tynab/rag-agent-platform",
+      "description": "🤖 Fully offline RAG and SDLC automation platform (Docker Compose) combining Ollama, Qdrant, and Neo4j for hybrid document Q&A, plus a 15-agent LangGraph workflow that turns requirements into analysis, design, and code.",
+      "isFork": false,
+      "languages": [
         {
-            "id": "R_kgDOG_vYHA",
-            "name": "RAG Agent Platform",
-            "createdAt": "2025-02-10",
-            "url": "https://github.com/Tynab/rag-agent-platform",
-            "description": "🤖 Fully offline RAG and SDLC automation platform (Docker Compose) combining Ollama, Qdrant, and Neo4j for hybrid document Q&A, plus a 15-agent LangGraph workflow that turns requirements into analysis, design, and code.",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "Python",
-                    "iconifyClass": "logos:python"
-                },
-                {
-                    "name": "FastAPI",
-                    "iconifyClass": "devicon:fastapi"
-                },
-                {
-                    "name": "LangChain",
-                    "iconifyClass": "simple-icons:langchain"
-                },
-                {
-                    "name": "LangGraph",
-                    "iconifyClass": "simple-icons:langgraph"
-                },
-                {
-                    "name": "Ollama",
-                    "iconifyClass": "devicon:ollama"
-                },
-                {
-                    "name": "Qdrant",
-                    "iconifyClass": "logos:qdrant-icon"
-                },
-                {
-                    "name": "Neo4j",
-                    "iconifyClass": "vscode-icons:file-type-light-neo4j"
-                },
-                {
-                    "name": "Open WebUI",
-                    "iconifyClass": "selfhst:open-webui"
-                },
-                {
-                    "name": "Watchtower",
-                    "iconifyClass": "selfhst:watchtower"
-                },
-                {
-                    "name": "Pydantic",
-                    "iconifyClass": "simple-icons:pydantic"
-                },
-                {
-                    "name": "HTML",
-                    "iconifyClass": "devicon:html5"
-                },
-                {
-                    "name": "CSS",
-                    "iconifyClass": "devicon:css3"
-                },
-                {
-                    "name": "Docker",
-                    "iconifyClass": "skill-icons:docker"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                }
-            ]
+          "name": "Python",
+          "iconifyClass": "logos:python"
         },
         {
-            "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
-            "name": "Animal Chess",
-            "createdAt": "2024-02-19",
-            "url": "https://github.com/Tynab/animal-chess",
-            "description": "🕹️ Pygame version of Animal Chess (Jungle) with player-vs-player, player-vs-computer, and computer-vs-computer modes, a search-based bot (minimax with alpha-beta pruning, BFS, A*), and a TensorFlow CNN trained through a notebook pipeline on logged match data.",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "Python",
-                    "iconifyClass": "logos:python"
-                },
-                {
-                    "name": "Jupyter Notebook",
-                    "iconifyClass": "logos:jupyter"
-                },
-                {
-                    "name": "Anaconda",
-                    "iconifyClass": "devicon:anaconda"
-                },
-                {
-                    "name": "TensorFlow",
-                    "iconifyClass": "logos:tensorflow"
-                },
-                {
-                    "name": "Keras",
-                    "iconifyClass": "devicon:keras"
-                },
-                {
-                    "name": "scikit-learn",
-                    "iconifyClass": "devicon:scikitlearn"
-                },
-                {
-                    "name": "Pandas",
-                    "iconifyClass": "devicon:pandas"
-                },
-                {
-                    "name": "NumPy",
-                    "iconifyClass": "devicon:numpy"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                },
-                {
-                    "name": "Git LFS",
-                    "iconifyClass": "simple-icons:gitlfs"
-                }
-            ]
+          "name": "FastAPI",
+          "iconifyClass": "devicon:fastapi"
         },
         {
-            "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
-            "name": "Snowflake ID Generator",
-            "createdAt": "2023-06-07",
-            "url": "https://github.com/Tynab-x-Longkunz/id-generator-snowflake",
-            "description": "❄️ Thread-safe C# Snowflake ID generator that produces sortable, unique 64-bit IDs from configurable worker and datacenter IDs, with base-36 encoding and decoding of every ID component.",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "C#",
-                    "iconifyClass": "devicon:csharp"
-                },
-                {
-                    "name": ".NET",
-                    "iconifyClass": "logos:dotnet"
-                },
-                {
-                    "name": "NuGet",
-                    "iconifyClass": "devicon:nuget"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                }
-            ]
+          "name": "LangChain",
+          "iconifyClass": "simple-icons:langchain"
         },
         {
-            "id": "MDEwOlJlcG9zaXRvcnkzMjcyMjI5Njk=",
-            "name": "YANLib",
-            "createdAt": "2023-01-15",
-            "url": "https://github.com/Tynab/YANLib",
-            "description": "📚 .NET 8 NuGet library of fluent, null-safe extension methods for parsing, collections, JSON, dates, and math, plus built-in Snowflake ID generation and automatic parallelization for large datasets.",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "C#",
-                    "iconifyClass": "devicon:csharp"
-                },
-                {
-                    "name": ".NET",
-                    "iconifyClass": "logos:dotnet"
-                },
-                {
-                    "name": "NuGet",
-                    "iconifyClass": "devicon:nuget"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                }
-            ]
+          "name": "LangGraph",
+          "iconifyClass": "simple-icons:langgraph"
         },
         {
-            "id": "R_kgDOGcPKSQ",
-            "name": "YANF",
-            "createdAt": "2022-09-29",
-            "url": "https://github.com/Tynab/YANF",
-            "description": "🧰 NuGet library for .NET Framework Windows Forms apps, adding restyled controls, a multi-language MessageBox, and loading, waiting, and update screens.",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "C#",
-                    "iconifyClass": "devicon:csharp"
-                },
-                {
-                    "name": ".NET",
-                    "iconifyClass": "logos:dotnet"
-                },
-                {
-                    "name": "NuGet",
-                    "iconifyClass": "devicon:nuget"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                }
-            ]
+          "name": "Ollama",
+          "iconifyClass": "devicon:ollama"
         },
         {
-            "id": "R_kgDOG0_8uQ",
-            "name": "Hotel Booking Analysis (Portugal)",
-            "createdAt": "2023-04-21",
-            "url": "https://github.com/Nihgi-DA08/capstone-project",
-            "description": "📊 Data-analysis capstone on Portuguese hotel bookings: data cleaning, exploratory analysis and visualization, a linear regression model, and an interactive Dash dashboard (pandas, scikit-learn, Plotly).",
-            "isFork": false,
-            "languages": [
-                {
-                    "name": "Python",
-                    "iconifyClass": "logos:python"
-                },
-                {
-                    "name": "Jupyter Notebook",
-                    "iconifyClass": "logos:jupyter"
-                },
-                {
-                    "name": "Anaconda",
-                    "iconifyClass": "devicon:anaconda"
-                },
-                {
-                    "name": "pandas",
-                    "iconifyClass": "devicon:pandas"
-                },
-                {
-                    "name": "scikit-learn",
-                    "iconifyClass": "devicon:scikitlearn"
-                },
-                {
-                    "name": "Plotly",
-                    "iconifyClass": "devicon:plotly"
-                },
-                {
-                    "name": "Seaborn",
-                    "iconifyClass": "devicon:seaborn"
-                },
-                {
-                    "name": "Matplotlib",
-                    "iconifyClass": "devicon:matplotlib"
-                },
-                {
-                    "name": "Gunicorn",
-                    "iconifyClass": "logos:gunicorn"
-                },
-                {
-                    "name": "Heroku",
-                    "iconifyClass": "devicon:heroku"
-                },
-                {
-                    "name": "Docker",
-                    "iconifyClass": "skill-icons:docker"
-                },
-                {
-                    "name": "Jenkins",
-                    "iconifyClass": "vscode-icons:file-type-jenkins"
-                },
-                {
-                    "name": "Git",
-                    "iconifyClass": "devicon:git"
-                },
-                {
-                    "name": "GitHub",
-                    "iconifyClass": "icon-park:github"
-                },
-                {
-                    "name": "Git LFS",
-                    "iconifyClass": "simple-icons:gitlfs"
-                }
-            ]
+          "name": "Qdrant",
+          "iconifyClass": "logos:qdrant-icon"
+        },
+        {
+          "name": "Neo4j",
+          "iconifyClass": "vscode-icons:file-type-light-neo4j"
+        },
+        {
+          "name": "Open WebUI",
+          "iconifyClass": "selfhst:open-webui"
+        },
+        {
+          "name": "Watchtower",
+          "iconifyClass": "selfhst:watchtower"
+        },
+        {
+          "name": "Pydantic",
+          "iconifyClass": "simple-icons:pydantic"
+        },
+        {
+          "name": "HTML",
+          "iconifyClass": "devicon:html5"
+        },
+        {
+          "name": "CSS",
+          "iconifyClass": "devicon:css3"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "skill-icons:docker"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
         }
-    ]
+      ]
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkyNDU0NjcyNzQ=",
+      "name": "Animal Chess",
+      "createdAt": "2024-02-19",
+      "url": "https://github.com/Tynab/animal-chess",
+      "description": "🕹️ Pygame version of Animal Chess (Jungle) with player-vs-player, player-vs-computer, and computer-vs-computer modes, a search-based bot (minimax with alpha-beta pruning, BFS, A*), and a TensorFlow CNN trained through a notebook pipeline on logged match data.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "Jupyter Notebook",
+          "iconifyClass": "logos:jupyter"
+        },
+        {
+          "name": "Anaconda",
+          "iconifyClass": "devicon:anaconda"
+        },
+        {
+          "name": "TensorFlow",
+          "iconifyClass": "logos:tensorflow"
+        },
+        {
+          "name": "Keras",
+          "iconifyClass": "devicon:keras"
+        },
+        {
+          "name": "scikit-learn",
+          "iconifyClass": "devicon:scikitlearn"
+        },
+        {
+          "name": "Pandas",
+          "iconifyClass": "devicon:pandas"
+        },
+        {
+          "name": "NumPy",
+          "iconifyClass": "devicon:numpy"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
+        },
+        {
+          "name": "Git LFS",
+          "iconifyClass": "simple-icons:gitlfs"
+        }
+      ]
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMjU5NDM1MTE=",
+      "name": "Snowflake ID Generator",
+      "createdAt": "2023-06-07",
+      "url": "https://github.com/Tynab-x-Longkunz/id-generator-snowflake",
+      "description": "❄️ Thread-safe C# Snowflake ID generator that produces sortable, unique 64-bit IDs from configurable worker and datacenter IDs, with base-36 encoding and decoding of every ID component.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "C#",
+          "iconifyClass": "devicon:csharp"
+        },
+        {
+          "name": ".NET",
+          "iconifyClass": "logos:dotnet"
+        },
+        {
+          "name": "NuGet",
+          "iconifyClass": "devicon:nuget"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
+        }
+      ]
+    },
+    {
+      "id": "MDEwOlJlcG9zaXRvcnkzMjcyMjI5Njk=",
+      "name": "YANLib",
+      "createdAt": "2023-01-15",
+      "url": "https://github.com/Tynab/YANLib",
+      "description": "📚 .NET 8 NuGet library of fluent, null-safe extension methods for parsing, collections, JSON, dates, and math, plus built-in Snowflake ID generation and automatic parallelization for large datasets.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "C#",
+          "iconifyClass": "devicon:csharp"
+        },
+        {
+          "name": ".NET",
+          "iconifyClass": "logos:dotnet"
+        },
+        {
+          "name": "NuGet",
+          "iconifyClass": "devicon:nuget"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOGcPKSQ",
+      "name": "YANF",
+      "createdAt": "2022-09-29",
+      "url": "https://github.com/Tynab/YANF",
+      "description": "🧰 NuGet library for .NET Framework Windows Forms apps, adding restyled controls, a multi-language MessageBox, and loading, waiting, and update screens.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "C#",
+          "iconifyClass": "devicon:csharp"
+        },
+        {
+          "name": ".NET",
+          "iconifyClass": "logos:dotnet"
+        },
+        {
+          "name": "NuGet",
+          "iconifyClass": "devicon:nuget"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOG0_8uQ",
+      "name": "Hotel Booking Analysis (Portugal)",
+      "createdAt": "2023-04-21",
+      "url": "https://github.com/Nihgi-DA08/capstone-project",
+      "description": "📊 Data-analysis capstone on Portuguese hotel bookings: data cleaning, exploratory analysis and visualization, a linear regression model, and an interactive Dash dashboard (pandas, scikit-learn, Plotly).",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "Jupyter Notebook",
+          "iconifyClass": "logos:jupyter"
+        },
+        {
+          "name": "Anaconda",
+          "iconifyClass": "devicon:anaconda"
+        },
+        {
+          "name": "pandas",
+          "iconifyClass": "devicon:pandas"
+        },
+        {
+          "name": "scikit-learn",
+          "iconifyClass": "devicon:scikitlearn"
+        },
+        {
+          "name": "Plotly",
+          "iconifyClass": "devicon:plotly"
+        },
+        {
+          "name": "Seaborn",
+          "iconifyClass": "devicon:seaborn"
+        },
+        {
+          "name": "Matplotlib",
+          "iconifyClass": "devicon:matplotlib"
+        },
+        {
+          "name": "Gunicorn",
+          "iconifyClass": "logos:gunicorn"
+        },
+        {
+          "name": "Heroku",
+          "iconifyClass": "devicon:heroku"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "skill-icons:docker"
+        },
+        {
+          "name": "Jenkins",
+          "iconifyClass": "vscode-icons:file-type-jenkins"
+        },
+        {
+          "name": "Git",
+          "iconifyClass": "devicon:git"
+        },
+        {
+          "name": "GitHub",
+          "iconifyClass": "icon-park:github"
+        },
+        {
+          "name": "Git LFS",
+          "iconifyClass": "simple-icons:gitlfs"
+        }
+      ]
+    }
+  ]
 }

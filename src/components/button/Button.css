@@ -19,7 +19,9 @@
   cursor: pointer;
   letter-spacing: 2px;
   /* transition đặt ở selector gốc để hiệu ứng chạy cả lúc vào lẫn lúc ra. */
-  transition: color 0.3s ease-in, background-color 0.3s ease-in;
+  transition:
+    color 0.3s ease-in,
+    background-color 0.3s ease-in;
 }
 .main-button:focus-visible {
   color: var(--color-text);

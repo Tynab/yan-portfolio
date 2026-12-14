@@ -22,7 +22,9 @@
 /* Hiệu ứng nhấc card (hover chuột và focus bàn phím) chỉ chạy khi không bật "giảm chuyển động". */
 @media (prefers-reduced-motion: no-preference) {
   .repo-card-div {
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    transition:
+      box-shadow 0.3s ease,
+      transform 0.3s ease;
   }
   .repo-card-div:focus-visible {
     transform: translateY(-2px);

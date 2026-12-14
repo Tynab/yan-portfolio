@@ -15,16 +15,23 @@
   opacity: 0;
   visibility: hidden;
   transform: translateY(10px);
-  transition: color 0.3s ease-in, background-color 0.3s ease-in,
-    opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0.3s;
+  transition:
+    color 0.3s ease-in,
+    background-color 0.3s ease-in,
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0s linear 0.3s;
 }
 
 #topButton.is-visible {
   opacity: 1;
   visibility: visible;
   transform: none;
-  transition: color 0.3s ease-in, background-color 0.3s ease-in,
-    opacity 0.3s ease, transform 0.3s ease;
+  transition:
+    color 0.3s ease-in,
+    background-color 0.3s ease-in,
+    opacity 0.3s ease,
+    transform 0.3s ease;
 }
 
 #topButton:focus-visible {

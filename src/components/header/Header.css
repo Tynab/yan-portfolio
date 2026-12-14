@@ -84,7 +84,9 @@
 .header .menu {
   max-height: 0;
   visibility: hidden;
-  transition: max-height 0.2s ease-out, visibility 0s linear 0.2s;
+  transition:
+    max-height 0.2s ease-out,
+    visibility 0s linear 0.2s;
 }
 
 .header .menu.menu-open {
