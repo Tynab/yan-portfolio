@@ -1,0 +1,7 @@
+# Tóm tắt: File/thư mục Prettier bỏ qua — output build, lockfile, nguồn asset và file tĩnh sinh sẵn.
+build/
+node_modules/
+package-lock.json
+assets-src/
+public/
+index.html

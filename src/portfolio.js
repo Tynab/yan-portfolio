@@ -687,7 +687,7 @@ const certifications = {
     {
       title: "HTML",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dUd-Vz0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – HTML",
@@ -696,7 +696,7 @@ const certifications = {
     {
       title: "JavaScript",
       subtitle: "HackerRank · Intermediate",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/9136c4f105da",
       alt_name: "HackerRank – JavaScript",
       color_code: "#FFE66D",
@@ -704,7 +704,7 @@ const certifications = {
     {
       title: "Python",
       subtitle: "HackerRank · Basic",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/923b39aff6b7",
       alt_name: "HackerRank – Python",
       color_code: "#6EC6FF",
@@ -712,7 +712,7 @@ const certifications = {
     {
       title: "Java",
       subtitle: "HackerRank · Basic",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/18b8b69e9e0f",
       alt_name: "HackerRank – Java",
       color_code: "#FF6B6B",
@@ -720,7 +720,7 @@ const certifications = {
     {
       title: "C#",
       subtitle: "HackerRank · Basic",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/6f13753d7cc6",
       alt_name: "HackerRank – C#",
       color_code: "#9B5DE5",
@@ -728,7 +728,7 @@ const certifications = {
     {
       title: "PHP",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/ekZ-Vz0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – PHP",
@@ -737,7 +737,7 @@ const certifications = {
     {
       title: "Go",
       subtitle: "HackerRank · Intermediate",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/fe8553df0712",
       alt_name: "HackerRank – Go",
       color_code: "#00C2FF",
@@ -747,7 +747,7 @@ const certifications = {
     {
       title: "Frontend Developer (React)",
       subtitle: "HackerRank · Role certification",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/4ad345e70e8d",
       alt_name: "HackerRank – Frontend Developer (React)",
       color_code: "#61DAFB",
@@ -755,7 +755,7 @@ const certifications = {
     {
       title: "Figma Prototyping",
       subtitle: "Udemy · Course completion",
-      logo_path: "udemy.png",
+      logo_path: "udemy.webp",
       certificate_link:
         "https://www.udemy.com/certificate/UC-1a6a9e4d-d01a-4515-a1bd-281e7283c34c/",
       alt_name: "Udemy – Figma Prototyping",
@@ -764,7 +764,7 @@ const certifications = {
     {
       title: "WordPress",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dEB_Vj0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – WordPress",
@@ -775,7 +775,7 @@ const certifications = {
     {
       title: "Java Spring MVC",
       subtitle: "CyberSoft Academy · Grade: Very Good",
-      logo_path: "cybersoft.png",
+      logo_path: "cybersoft.webp",
       certificate_link:
         "https://drive.google.com/file/d/10JSIUge0uaZv09QnLi13nMMEI8js1xl-/view?usp=drive_link",
       alt_name: "CyberSoft Academy – Java Spring MVC",
@@ -784,7 +784,7 @@ const certifications = {
     {
       title: "REST API",
       subtitle: "HackerRank · Intermediate",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/51c373908367",
       alt_name: "HackerRank – REST API",
       color_code: "#FF4D6D",
@@ -792,7 +792,7 @@ const certifications = {
     {
       title: "Software Engineer Role",
       subtitle: "HackerRank · Problem Solving, SQL, REST APIs",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/21f4d932e858",
       alt_name: "HackerRank – Software Engineer Role",
       color_code: "#7B2CBF",
@@ -800,7 +800,7 @@ const certifications = {
     {
       title: "Problem Solving",
       subtitle: "HackerRank · Intermediate",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/afa149d488a2",
       alt_name: "HackerRank – Problem Solving",
       color_code: "#FFD60A",
@@ -810,7 +810,7 @@ const certifications = {
     {
       title: "SQL",
       subtitle: "HackerRank · Advanced",
-      logo_path: "hackerrank.png",
+      logo_path: "hackerrank.webp",
       certificate_link: "https://www.hackerrank.com/certificates/9c262c7c1e37",
       alt_name: "HackerRank – SQL",
       color_code: "#F8961E",
@@ -818,7 +818,7 @@ const certifications = {
     {
       title: "MySQL",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dEB_Vz0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – MySQL",
@@ -827,7 +827,7 @@ const certifications = {
     {
       title: "Data Analytics with Python",
       subtitle: "CyberSoft Academy · Course completion",
-      logo_path: "cybersoft.png",
+      logo_path: "cybersoft.webp",
       certificate_link:
         "https://drive.google.com/file/d/1-4gb3YPDXbZqzrPKO_rbRI1pVEQTQy6s/view?usp=drive_link",
       alt_name: "CyberSoft Academy – Data Analytics with Python",
@@ -836,7 +836,7 @@ const certifications = {
     {
       title: "Statistical Machine Learning",
       subtitle: "CyberSoft Academy · Course completion",
-      logo_path: "cybersoft.png",
+      logo_path: "cybersoft.webp",
       certificate_link:
         "https://drive.google.com/file/d/1-H9-u_GGE_xa5Aq2Q9dpcBbhi9R00Ebw/view?usp=drive_link",
       alt_name: "CyberSoft Academy – Statistical Machine Learning",
@@ -847,7 +847,7 @@ const certifications = {
     {
       title: "Git",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dUd-Vj0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – Git",
@@ -856,7 +856,7 @@ const certifications = {
     {
       title: "DevOps on AWS",
       subtitle: "DevOpsEdu · Course completion",
-      logo_path: "devopseduvn.png",
+      logo_path: "devopseduvn.webp",
       certificate_link:
         "https://devopsedu.vn/certificate/?cert_hash=18b51461aaf0b6be",
       alt_name: "DevOpsEdu – DevOps on AWS",
@@ -865,7 +865,7 @@ const certifications = {
     {
       title: "Practical Kubernetes",
       subtitle: "DevOpsEdu · Course completion",
-      logo_path: "devopseduvn.png",
+      logo_path: "devopseduvn.webp",
       certificate_link:
         "https://devopsedu.vn/certificate/?cert_hash=ad4567a08148061a",
       alt_name: "DevOpsEdu – Practical Kubernetes",
@@ -874,7 +874,7 @@ const certifications = {
     {
       title: "Logging for DevOps",
       subtitle: "DevOpsEdu · Course completion",
-      logo_path: "devopseduvn.png",
+      logo_path: "devopseduvn.webp",
       certificate_link:
         "https://devopsedu.vn/certificate/?cert_hash=1b891b616f6076a2",
       alt_name: "DevOpsEdu – Logging for DevOps",
@@ -883,7 +883,7 @@ const certifications = {
     {
       title: "Web Developer Security",
       subtitle: "Hacksplaining · Course completion",
-      logo_path: "hacksplaining.png",
+      logo_path: "hacksplaining.webp",
       certificate_link:
         "https://drive.google.com/file/d/1m6heXZHCLq76ABVKRukNBPL80i6uAsVA/view?usp=drive_link",
       alt_name: "Hacksplaining – Web Developer Security",
@@ -892,7 +892,7 @@ const certifications = {
     {
       title: "Digital Transformation",
       subtitle: "FPT Corporate University · Course completion",
-      logo_path: "fpt.png",
+      logo_path: "fpt.webp",
       certificate_link:
         "https://drive.google.com/file/d/1--a1O9aOZuRz6wjtQUmCSTvxRYEZBm2X/view?usp=drive_link",
       alt_name: "FPT Corporate University – Digital Transformation",
@@ -903,7 +903,7 @@ const certifications = {
     {
       title: "Unity",
       subtitle: "Udemy · Course completion",
-      logo_path: "udemy.png",
+      logo_path: "udemy.webp",
       certificate_link:
         "https://www.udemy.com/certificate/UC-74458ff2-07ea-4938-878c-b4382991ebea/",
       alt_name: "Udemy – Unity",
@@ -912,7 +912,7 @@ const certifications = {
     {
       title: "Blender 3D",
       subtitle: "Udemy · Course completion",
-      logo_path: "udemy.png",
+      logo_path: "udemy.webp",
       certificate_link:
         "https://www.udemy.com/certificate/UC-83b5cbe6-096e-4fc4-8dfa-6fb1c4278580/",
       alt_name: "Udemy – Blender 3D",
@@ -923,7 +923,7 @@ const certifications = {
     {
       title: "SEO",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dUR_Wj0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – SEO",
@@ -932,7 +932,7 @@ const certifications = {
     {
       title: "Presentation",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/ekZ7Vz0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – Presentation",
@@ -941,7 +941,7 @@ const certifications = {
     {
       title: "Agile",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dUd-VT0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – Agile",
@@ -950,7 +950,7 @@ const certifications = {
     {
       title: "Teamwork",
       subtitle: "TestCenter · Top 20% of test-takers",
-      logo_path: "testcenter.png",
+      logo_path: "testcenter.webp",
       certificate_link:
         "https://certificate.testcenter.vn/dE94Uz0fMlcZNV9GVjE2bFN7SXU",
       alt_name: "TestCenter – Teamwork",
@@ -974,7 +974,7 @@ const experience = {
           title: "Technical Leader",
           company: "Terralogic",
           company_url: "https://terralogic.com/",
-          logo_path: "terralogic.png",
+          logo_path: "terralogic.webp",
           duration: "Nov 2023 – Present",
           location: "Tan Binh, Ho Chi Minh City",
           description:
@@ -984,7 +984,7 @@ const experience = {
           title: "Technical Leader",
           company: "Hoozing",
           company_url: "https://hoozing.com/",
-          logo_path: "hoozing.png",
+          logo_path: "hoozing.webp",
           duration: "Jul 2023 – Nov 2023",
           location: "Thu Duc, Ho Chi Minh City",
           description:
@@ -994,7 +994,7 @@ const experience = {
           title: "Team Leader",
           company: "FPT Retail",
           company_url: "https://frt.vn/",
-          logo_path: "frt.png",
+          logo_path: "frt.webp",
           duration: "Jul 2022 – Jul 2023",
           location: "District 7, Ho Chi Minh City",
           description:
@@ -1004,7 +1004,7 @@ const experience = {
           title: "Team Leader",
           company: "Emar Viet Nam",
           company_url: "https://www.emar.co.jp/",
-          logo_path: "emar.png",
+          logo_path: "emar.webp",
           duration: "Jul 2017 – Jul 2022",
           location: "District 8, Ho Chi Minh City",
           description:
@@ -1019,7 +1019,7 @@ const experience = {
           title: "Embedded Software Intern",
           company: "AMPM",
           company_url: "https://ampm.vn/",
-          logo_path: "ampm.png",
+          logo_path: "ampm.webp",
           duration: "Jan 2017 – Mar 2017",
           location: "Tan Binh, Ho Chi Minh City",
           description:
@@ -1034,7 +1034,7 @@ const experience = {
           title: "Mentor & Lecturer",
           company: "CyberSoft Academy",
           company_url: "https://cybersoft.edu.vn/",
-          logo_path: "cybersoft_academy.png",
+          logo_path: "cybersoft_academy.webp",
           duration: "Jun 2023 – Jun 2024",
           location: "District 1, Ho Chi Minh City",
           description:

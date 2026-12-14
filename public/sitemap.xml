@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Danh sách trang công khai cho công cụ tìm kiếm; giữ khớp các route trong src/containers/Main.jsx. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://yamiannephilim.com/</loc></url>
+  <url><loc>https://yamiannephilim.com/certifications</loc></url>
+  <url><loc>https://yamiannephilim.com/experience</loc></url>
+  <url><loc>https://yamiannephilim.com/projects</loc></url>
+  <url><loc>https://yamiannephilim.com/contact</loc></url>
+</urlset>

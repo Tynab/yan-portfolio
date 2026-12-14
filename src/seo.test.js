@@ -19,7 +19,10 @@ describe("SEO production domain", () => {
   it("uses the apex for canonical and Open Graph URLs in index.html", () => {
     const html = read("index.html");
 
-    expect(html).toContain(`<link rel="canonical" href="${APEX}" />`);
+    // data-rh: Helmet (PageTitle) thay canonical này bằng canonical của trang đang mở.
+    expect(html).toContain(
+      `<link rel="canonical" href="${APEX}" data-rh="true" />`
+    );
     expect(html).toContain(`<meta property="og:url" content="${APEX}" />`);
     expect(html).toContain(
       `<meta property="og:image" content="${APEX}og-image.png" />`
@@ -39,8 +42,20 @@ describe("SEO production domain", () => {
       "src/portfolio.js",
       "public/manifest.json",
       "public/robots.txt",
+      "public/sitemap.xml",
     ]) {
       expect(read(file)).not.toContain(OLD_HOST);
     }
+  });
+
+  it("lists the public routes on the apex in sitemap.xml, linked from robots.txt", () => {
+    const sitemap = read("public/sitemap.xml");
+    const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(locs).toEqual(
+      ["", "certifications", "experience", "projects", "contact"].map(
+        (path) => `${APEX}${path}`
+      )
+    );
+    expect(read("public/robots.txt")).toContain(`Sitemap: ${APEX}sitemap.xml`);
   });
 });

@@ -8,7 +8,7 @@
          description/og:description = greeting.subTitle; <title>/og:title/og:image:alt = seo.title trong src/portfolio.js (giữ các nơi giống nhau).
          og:image = public/og-image.png (1200×630), sinh từ assets-src/og-image.html (xem assets-src/README.md). -->
     <meta name="description" content="Technical Leader in software architecture, full-stack development (.NET, Spring, React), cloud and DevOps (AWS, Kubernetes), and AI/data solutions." />
-    <link rel="canonical" href="https://yamiannephilim.com/" />
+    <link rel="canonical" href="https://yamiannephilim.com/" data-rh="true" />
     <meta property="og:title" content="Nguyen Dang Truong An (Yami An) – Technical Leader" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Yami An" />
@@ -23,14 +23,6 @@
     <meta name="author" content="Nguyen Dang Truong An (Yami An)" />
     <meta name="application-name" content="Yami An" />
 
-    <link rel="apple-touch-icon" sizes="57x57" href="/icons/apple-icon-57x57.png">
-    <link rel="apple-touch-icon" sizes="60x60" href="/icons/apple-icon-60x60.png">
-    <link rel="apple-touch-icon" sizes="72x72" href="/icons/apple-icon-72x72.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="/icons/apple-icon-76x76.png">
-    <link rel="apple-touch-icon" sizes="114x114" href="/icons/apple-icon-114x114.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="/icons/apple-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="144x144" href="/icons/apple-icon-144x144.png">
-    <link rel="apple-touch-icon" sizes="152x152" href="/icons/apple-icon-152x152.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-icon-180x180.png">
     <link rel="icon" type="image/png" sizes="192x192" href="/icons/android-icon-192x192.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png">
@@ -60,14 +52,11 @@
       gtag('config', 'AW-825508380');
     </script>
 
-    <!-- defer: không chặn first paint; Iconify tự quét và theo dõi DOM sau khi React render. -->
-    <script defer src="https://code.iconify.design/1/1.0.4/iconify.min.js"></script>
-
     <title>Nguyen Dang Truong An (Yami An) – Technical Leader</title>
   </head>
   <body>
     <noscript>Portfolio of Nguyen Dang Truong An (Yami An), Technical Leader in Ho Chi Minh City. Please enable JavaScript to view the full site.</noscript>
     <div id="root"></div>
-    <script type="module" src="/src/index.js"></script>
+    <script type="module" src="/src/index.jsx"></script>
   </body>
 </html>

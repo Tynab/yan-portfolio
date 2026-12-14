@@ -1,0 +1,32 @@
+# Tóm tắt: Dependabot cập nhật dependency npm và GitHub Actions mỗi tháng, gom bản minor/patch thành một PR.
+# Bỏ qua các bản major đang bị chặn có chủ ý (xem CLAUDE.md): Vite giữ v7, ESLint giữ v9 tới khi
+# eslint-plugin-react hỗ trợ v10, React giữ v18.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-patch:
+        update-types: [minor, patch]
+    ignore:
+      - dependency-name: vite
+        update-types: [version-update:semver-major]
+      - dependency-name: eslint
+        update-types: [version-update:semver-major]
+      - dependency-name: "@eslint/js"
+        update-types: [version-update:semver-major]
+      - dependency-name: react
+        update-types: [version-update:semver-major]
+      - dependency-name: react-dom
+        update-types: [version-update:semver-major]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]

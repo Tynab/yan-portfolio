@@ -34,7 +34,7 @@ py scripts\generate-icons.py C:\Users\Tynab\Pictures\avatar.jpg
 python3 scripts/generate-icons.py avatar.jpg --focus 0.5,0.4 --zoom 1.3 --out /tmp/icons-preview
 ```
 
-- Script cắt vuông, xoay theo EXIF, chuyển về sRGB, thu nhỏ bằng Lanczos, ghi đúng tên/kích thước mà `index.html` và `public/manifest.json` tham chiếu (kể cả `favicon.ico` 16+32+48 và `android-icon-512x512.png`) và **bỏ toàn bộ metadata** (EXIF/GPS) của ảnh gốc.
+- Script cắt vuông, xoay theo EXIF, chuyển về sRGB, thu nhỏ bằng Lanczos, ghi đúng tên/kích thước mà `index.html` và `public/manifest.json` tham chiếu (apple-touch 180px, Android 192/512px, favicon 16/32/96px và `favicon.ico` 16+32+48, ms-tile 144px — `src/siteIcons.test.js` báo lỗi nếu thiếu file hoặc thừa file) và **bỏ toàn bộ metadata** (EXIF/GPS) của ảnh gốc.
 - Với thư mục mặc định, script cũng chép `favicon.ico` sang `public/favicon.ico`. Cloudflare Pages không có nginx alias `/favicon.ico` → `/icons/favicon.ico`, nên file gốc này là bắt buộc; đừng xóa nó khi sinh lại icon.
 - Nên dùng ảnh có cạnh ngắn ≥ 512px; nhỏ hơn thì script vẫn chạy nhưng cảnh báo các size bị phóng to.
 - Không cần commit ảnh gốc; nếu muốn lưu lại thì đặt trong thư mục này.

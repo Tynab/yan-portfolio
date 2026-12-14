@@ -73,12 +73,13 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_OUT = os.path.join(REPO_ROOT, "public", "icons")
 
 # (tên file, cạnh px, nhóm). Nhóm "apple" được làm phẳng alpha lên --background.
+# Chỉ sinh các kích thước index.html/manifest.json thực sự tham chiếu: iOS hiện tại chỉ dùng 180px,
+# Android/Chrome cần 192px + 512px trong manifest, ms-tile chỉ cần 144px (không có browserconfig.xml).
 ICON_SPECS = (
-    [(f"apple-icon-{n}x{n}.png", n, "apple") for n in (57, 60, 72, 76, 114, 120, 144, 152, 180)]
-    + [("apple-icon.png", 192, "apple"), ("apple-icon-precomposed.png", 192, "apple")]
-    + [(f"android-icon-{n}x{n}.png", n, "android") for n in (36, 48, 72, 96, 144, 192, 512)]
+    [("apple-icon-180x180.png", 180, "apple")]
+    + [(f"android-icon-{n}x{n}.png", n, "android") for n in (192, 512)]
     + [(f"favicon-{n}x{n}.png", n, "favicon") for n in (16, 32, 96)]
-    + [(f"ms-icon-{n}x{n}.png", n, "ms") for n in (70, 144, 150, 310)]
+    + [("ms-icon-144x144.png", 144, "ms")]
 )
 ICO_NAME = "favicon.ico"
 ICO_SIZES = (16, 32, 48)

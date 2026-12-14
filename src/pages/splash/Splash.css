@@ -46,7 +46,7 @@
   }
 }
 
-/* Giảm chuyển động: Splash.js chuyển thẳng sang /home; tắt luôn animation phòng khi màn này vẫn hiện. */
+/* Giảm chuyển động: Splash.jsx chuyển thẳng sang /home; tắt luôn animation phòng khi màn này vẫn hiện. */
 @media (prefers-reduced-motion: reduce) {
   .screen {
     animation: none;

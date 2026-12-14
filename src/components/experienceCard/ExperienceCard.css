@@ -59,7 +59,7 @@
   transform: translateX(-50%);
 }
 
-/* -50px = CARD_GAP trong ExperienceCard.js: nối liền với đoạn dưới của card phía trên. */
+/* -50px = CARD_GAP trong ExperienceCard.jsx: nối liền với đoạn dưới của card phía trên. */
 .experience-card-line-top {
   top: -50px;
   bottom: 50%;
