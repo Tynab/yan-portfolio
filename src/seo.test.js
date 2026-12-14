@@ -1,6 +1,6 @@
 // Tóm tắt: Chốt domain production là apex yamiannephilim.com — SEO tĩnh trong index.html, seo.og.url
 // (nguồn JSON-LD Person.url) và template ảnh chia sẻ phải cùng một domain, không còn portfolio.*.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { seo } from "./portfolio";
 
@@ -57,5 +57,20 @@ describe("SEO production domain", () => {
       )
     );
     expect(read("public/robots.txt")).toContain(`Sitemap: ${APEX}sitemap.xml`);
+  });
+
+  // Chủ site đã bỏ quảng cáo: không nạp AdSense/gtag và không còn ads.txt.
+  it("loads no ad or tracking scripts", () => {
+    const html = read("index.html");
+
+    for (const marker of [
+      "googlesyndication",
+      "adsbygoogle",
+      "googletagmanager",
+      "gtag(",
+    ]) {
+      expect(html).not.toContain(marker);
+    }
+    expect(existsSync(resolve(process.cwd(), "public/ads.txt"))).toBe(false);
   });
 });
