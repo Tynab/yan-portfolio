@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react";
 import "./Header.css";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { greeting } from "../../portfolio.js";
-import SeoHeader from "../seoHeader/SeoHeader";
 
 const navItems = [
   { path: "/", label: "Home" },
@@ -12,7 +11,7 @@ const navItems = [
   { path: "/contact", label: "Contact" },
 ];
 
-// Tóm tắt: Header điều phối SEO metadata, logo và menu điều hướng chính.
+// Tóm tắt: Header gồm logo và menu điều hướng chính.
 function Header() {
   const { pathname } = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -38,54 +37,51 @@ function Header() {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
+  // Header hiện ngay, không chờ hiệu ứng Fade.
   return (
-    <>
-      {/* Header hiện ngay, không chờ hiệu ứng Fade. */}
-      <SeoHeader />
-      <div>
-        <header className="header">
-          {/* Link thường (không phải NavLink) để logo không bao giờ mang aria-current; luôn về Home ("/").
+    <div>
+      <header className="header">
+        {/* Link thường (không phải NavLink) để logo không bao giờ mang aria-current; luôn về Home ("/").
               aria-label đặt tên rõ ràng; hai dấu ngoặc chỉ để trang trí nên ẩn khỏi screen reader. */}
-          <Link
-            to="/"
-            className="logo"
-            onClick={closeMenu}
-            aria-label={`${greeting.logo_name} – Home`}
+        <Link
+          to="/"
+          className="logo"
+          onClick={closeMenu}
+          aria-label={`${greeting.logo_name} – Home`}
+        >
+          <span aria-hidden="true"> &lt;</span>
+          <span className="logo-name">{greeting.logo_name}</span>
+          <span aria-hidden="true">/&gt;</span>
+        </Link>
+        {/* Nút thật (thay cho checkbox ẩn) để bàn phím và screen reader mở được menu dưới 768px. */}
+        <button
+          ref={toggleRef}
+          type="button"
+          className="menu-icon"
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+          aria-label={menuOpen ? "Close menu" : "Open menu"}
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <span className="navicon" aria-hidden="true"></span>
+        </button>
+        <nav aria-label="Primary">
+          <ul
+            id="primary-navigation"
+            className={menuOpen ? "menu menu-open" : "menu"}
           >
-            <span aria-hidden="true"> &lt;</span>
-            <span className="logo-name">{greeting.logo_name}</span>
-            <span aria-hidden="true">/&gt;</span>
-          </Link>
-          {/* Nút thật (thay cho checkbox ẩn) để bàn phím và screen reader mở được menu dưới 768px. */}
-          <button
-            ref={toggleRef}
-            type="button"
-            className="menu-icon"
-            aria-expanded={menuOpen}
-            aria-controls="primary-navigation"
-            aria-label={menuOpen ? "Close menu" : "Open menu"}
-            onClick={() => setMenuOpen((open) => !open)}
-          >
-            <span className="navicon" aria-hidden="true"></span>
-          </button>
-          <nav aria-label="Primary">
-            <ul
-              id="primary-navigation"
-              className={menuOpen ? "menu menu-open" : "menu"}
-            >
-              {navItems.map((item) => (
-                <li key={item.path}>
-                  {/* end: chỉ khớp đúng path, không đánh dấu active cho route con. */}
-                  <NavLink to={item.path} end onClick={closeMenu}>
-                    {item.label}
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        </header>
-      </div>
-    </>
+            {navItems.map((item) => (
+              <li key={item.path}>
+                {/* end: chỉ khớp đúng path, không đánh dấu active cho route con. */}
+                <NavLink to={item.path} end onClick={closeMenu}>
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </header>
+    </div>
   );
 }
 

@@ -1,6 +1,7 @@
 import React, { Suspense, useEffect, useRef } from "react";
 import { Outlet, useLocation, useNavigationType } from "react-router-dom";
 import Header from "../header/Header";
+import SeoHeader from "../seoHeader/SeoHeader";
 import TopButton from "../topButton/TopButton";
 
 // Tóm tắt: Layout route dùng chung — Header + trang hiện tại (<Outlet/>) + nút cuộn lên (TopButton).
@@ -29,6 +30,8 @@ function PageLayout() {
 
   return (
     <>
+      {/* JSON-LD Person và title mặc định của site, dùng chung cho mọi trang trong layout. */}
+      <SeoHeader />
       <Header />
       <main id="main-content" tabIndex={-1} ref={mainRef}>
         <Suspense fallback={<div className="page-loading" aria-busy="true" />}>

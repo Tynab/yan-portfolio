@@ -29,8 +29,8 @@ function SeoHeader() {
     ?.experiences?.at(0);
 
   const credentials = certifications.certifications.map((certification) => {
+    // Đối tượng lồng trong Person dùng chung @context của Person, không khai báo lại.
     return {
-      "@context": "https://schema.org",
       "@type": "EducationalOccupationalCredential",
       url: certification.certificate_link,
       name: certification.title,

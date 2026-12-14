@@ -16,7 +16,7 @@ export function canonicalUrl(pathname) {
   return new URL(pathname, seo.og.url).href;
 }
 
-// Helmet của trang mount sau SeoHeader (nằm trong Header) nên title của trang được ưu tiên.
+// Helmet của trang mount sau SeoHeader (trong PageLayout) nên title của trang được ưu tiên.
 // Canonical tĩnh trong index.html mang data-rh nên Helmet thay nó bằng canonical của trang đang mở.
 function PageTitle({ title, noindex = false }) {
   const { pathname } = useLocation();

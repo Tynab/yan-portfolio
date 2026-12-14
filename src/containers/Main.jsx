@@ -13,7 +13,9 @@ const Certifications = lazy(
 const Experience = lazy(() => import("../pages/experience/Experience"));
 const Contact = lazy(() => import("../pages/contact/ContactComponent"));
 const Projects = lazy(() => import("../pages/projects/Projects"));
-const Error404 = lazy(() => import("../pages/errors/error404/Error"));
+const NotFoundPage = lazy(
+  () => import("../pages/errors/error404/NotFoundPage")
+);
 
 // Khi bật splash, lần đầu vào "/" chuyển sang /splash; Splash xong thì quay lại "/" và hiện Home.
 function HomeEntry({ theme }) {
@@ -52,7 +54,7 @@ export default function Main({ theme }) {
             <Route path="/contact" element={<Contact theme={theme} />} />
             <Route path="/projects" element={<Projects theme={theme} />} />
             {/* Catch-all: mọi path không khớp route nào ở trên đều rơi vào trang 404. */}
-            <Route path="*" element={<Error404 />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
       </Suspense>

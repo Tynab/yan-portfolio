@@ -5,7 +5,8 @@ import { Link } from "react-router-dom";
 import PageTitle from "../../../components/seoHeader/PageTitle";
 
 // Tóm tắt: Trang lỗi 404 giữ layout theme và CTA quay về Home.
-function Error() {
+// Tên NotFoundPage (không phải Error) để không che khuất class Error có sẵn của JavaScript.
+function NotFoundPage() {
   return (
     <div className="error-main">
       <PageTitle title="Page Not Found" noindex />
@@ -31,4 +32,4 @@ function Error() {
   );
 }
 
-export default Error;
+export default NotFoundPage;
