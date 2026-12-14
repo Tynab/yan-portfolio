@@ -1,6 +1,8 @@
 # Tóm tắt: Dependabot cập nhật dependency npm và GitHub Actions mỗi tháng, gom bản minor/patch thành một PR.
 # Bỏ qua các bản major đang bị chặn có chủ ý (xem CLAUDE.md): Vite giữ v7, ESLint giữ v9 tới khi
-# eslint-plugin-react hỗ trợ v10, React giữ v18.
+# eslint-plugin-react hỗ trợ v10, React giữ v18. Thêm ba bản không tương thích:
+# @vitejs/plugin-react 6 bắt buộc Vite 8; react-awesome-reveal 5 bỏ API Fade đang dùng;
+# lint-staged 17 cần Node >=22.22.1 trong khi engines hỗ trợ từ 22.13.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -21,6 +23,12 @@ updates:
       - dependency-name: react
         update-types: [version-update:semver-major]
       - dependency-name: react-dom
+        update-types: [version-update:semver-major]
+      - dependency-name: "@vitejs/plugin-react"
+        update-types: [version-update:semver-major]
+      - dependency-name: react-awesome-reveal
+        update-types: [version-update:semver-major]
+      - dependency-name: lint-staged
         update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
