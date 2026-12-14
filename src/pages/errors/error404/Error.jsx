@@ -1,5 +1,4 @@
 import React from "react";
-import { Fade } from "react-awesome-reveal";
 import "../../../components/button/Button.css";
 import "./Error.css";
 import { Link } from "react-router-dom";
@@ -11,7 +10,8 @@ function Error() {
     <div className="error-main">
       <PageTitle title="Page Not Found" noindex />
       <div className="error-class">
-        <Fade direction="up" duration={2000} triggerOnce>
+        {/* Phần đầu trang hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP). */}
+        <div>
           <h1>Oops! Page not found</h1>
           <p className="error-404">404</p>
           <p>
@@ -25,7 +25,7 @@ function Error() {
           >
             Go Home
           </Link>
-        </Fade>
+        </div>
       </div>
     </div>
   );

@@ -4,7 +4,6 @@ import CompetitiveSites from "../../components/competitiveSites/CompetitiveSites
 import CertificationsImg from "./CertificationsImg";
 import { certifications, competitiveSites } from "../../portfolio";
 import "./CertificationsPage.css";
-import { Fade } from "react-awesome-reveal";
 import PageTitle from "../../components/seoHeader/PageTitle";
 
 // Tóm tắt: Trang Certifications — hồ sơ luyện tập và danh sách chứng chỉ.
@@ -13,7 +12,8 @@ function CertificationsPage({ theme }) {
     <div className="certifications-main">
       <PageTitle title="Certifications" />
       <div className="basic-certifications">
-        <Fade direction="up" duration={2000} triggerOnce>
+        {/* Phần đầu trang hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP). */}
+        <div>
           <div className="heading-div">
             <div className="heading-img-div">
               <CertificationsImg theme={theme} />
@@ -28,7 +28,7 @@ function CertificationsPage({ theme }) {
               <CompetitiveSites logos={competitiveSites.competitiveSites} />
             </div>
           </div>
-        </Fade>
+        </div>
         {certifications.certifications.length > 0 ? (
           <Certifications theme={theme} />
         ) : null}

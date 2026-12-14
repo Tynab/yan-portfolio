@@ -19,7 +19,8 @@ function Contact({ theme }) {
     <div className="contact-main">
       <PageTitle title="Contact" />
       <div className="basic-contact">
-        <Fade direction="up" duration={1000} triggerOnce>
+        {/* Phần đầu trang hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP). */}
+        <div>
           <div className="contact-heading-div">
             <div className="contact-heading-img-div">
               <img
@@ -59,7 +60,7 @@ function Contact({ theme }) {
               </div>
             </div>
           </div>
-        </Fade>
+        </div>
         <Fade direction="up" duration={1000} triggerOnce>
           <div className="blog-heading-div">
             <div className="blog-heading-text-div">

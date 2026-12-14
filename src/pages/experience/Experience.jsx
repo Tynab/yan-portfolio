@@ -2,7 +2,6 @@ import React from "react";
 import ExperienceAccordion from "../../containers/experienceAccordion/ExperienceAccordion";
 import "./Experience.css";
 import { experience } from "../../portfolio.js";
-import { Fade } from "react-awesome-reveal";
 import ExperienceImg from "./ExperienceImg";
 import PageTitle from "../../components/seoHeader/PageTitle";
 
@@ -12,7 +11,8 @@ function Experience({ theme }) {
     <div className="experience-main">
       <PageTitle title={experience.title} />
       <div className="basic-experience">
-        <Fade direction="up" duration={2000} triggerOnce>
+        {/* Phần đầu trang hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP). */}
+        <div>
           <div className="experience-heading-div">
             <div className="experience-heading-img-div">
               <ExperienceImg theme={theme} />
@@ -38,7 +38,7 @@ function Experience({ theme }) {
               </p>
             </div>
           </div>
-        </Fade>
+        </div>
       </div>
       <ExperienceAccordion sections={experience["sections"]} theme={theme} />
     </div>

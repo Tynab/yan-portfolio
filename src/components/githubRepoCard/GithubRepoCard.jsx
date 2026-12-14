@@ -28,7 +28,7 @@ export default function GithubRepoCard({ repo, theme }) {
       aria-describedby={descriptionId}
       style={{ backgroundColor: theme.highlight }}
     >
-      <Fade direction="up" duration={2000} triggerOnce>
+      <Fade direction="up" duration={1000} triggerOnce>
         <div>
           <div className="repo-name-div">
             <svg

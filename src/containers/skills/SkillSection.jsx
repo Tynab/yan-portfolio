@@ -28,7 +28,7 @@ function SkillSection({ theme }) {
           <div key={i} className="skills-main-div">
             <Fade
               direction="left"
-              duration={2000}
+              duration={1000}
               className="skills-image-reveal"
               triggerOnce
             >
@@ -43,10 +43,10 @@ function SkillSection({ theme }) {
                   {skill.title}
                 </h3>
               </Fade>
-              <Fade direction="right" duration={1500} triggerOnce>
+              <Fade direction="right" duration={1000} triggerOnce>
                 <SoftwareSkill logos={skill.softwareSkills} />
               </Fade>
-              <Fade direction="right" duration={2000} triggerOnce>
+              <Fade direction="right" duration={1000} triggerOnce>
                 <div>
                   {skill.skills.map((skillSentence, i) => {
                     return (

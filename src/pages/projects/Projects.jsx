@@ -1,7 +1,6 @@
 import React from "react";
 import GithubRepoCard from "../../components/githubRepoCard/GithubRepoCard";
 import Button from "../../components/button/Button";
-import { Fade } from "react-awesome-reveal";
 import { greeting, projectsHeader } from "../../portfolio.js";
 import ProjectsData from "../../shared/opensource/projects.json";
 import "./Projects.css";
@@ -14,7 +13,8 @@ function Projects({ theme }) {
     <div className="projects-main">
       <PageTitle title={projectsHeader.title} />
       <div className="basic-projects">
-        <Fade direction="up" duration={2000} triggerOnce>
+        {/* Phần đầu trang hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP). */}
+        <div>
           <div className="projects-heading-div">
             <div className="projects-heading-img-div">
               <ProjectsImg theme={theme} />
@@ -34,7 +34,7 @@ function Projects({ theme }) {
               </p>
             </div>
           </div>
-        </Fade>
+        </div>
       </div>
       <div className="repo-cards-div-main">
         {ProjectsData.data.map((repo) => {

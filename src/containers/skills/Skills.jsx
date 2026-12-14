@@ -9,7 +9,7 @@ export default function Skills(props) {
   return (
     <div className="main" id="skills">
       <div className="skills-header-div">
-        <Fade direction="up" duration={2000} triggerOnce>
+        <Fade direction="up" duration={1000} triggerOnce>
           <h2 className="skills-header" style={{ color: theme.text }}>
             What I Do
           </h2>

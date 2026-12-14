@@ -7,7 +7,7 @@ function CertificationCard({ certificate, theme }) {
   return (
     <Fade
       direction="up"
-      duration={2000}
+      duration={1000}
       className="cert-card-reveal"
       triggerOnce
     >

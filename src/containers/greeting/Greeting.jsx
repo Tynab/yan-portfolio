@@ -3,14 +3,14 @@ import "./Greeting.css";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
 import { greeting } from "../../portfolio";
-import { Fade } from "react-awesome-reveal";
 import FeelingProud from "./FeelingProud";
 
 // Tóm tắt: Hero section trang chủ hiển thị tên, mô tả, social links và CTA xem resume.
 export default function Greeting(props) {
   const theme = props.theme;
+  // Hero hiện ngay, không chờ hiệu ứng Fade (tránh nội dung bị ẩn lúc tải và chậm LCP).
   return (
-    <Fade direction="up" duration={2000} triggerOnce>
+    <div>
       <div className="greet-main" id="greeting">
         <div className="greeting-main">
           <div className="greeting-text-div">
@@ -45,6 +45,6 @@ export default function Greeting(props) {
           </div>
         </div>
       </div>
-    </Fade>
+    </div>
   );
 }

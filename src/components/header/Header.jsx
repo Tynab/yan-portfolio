@@ -1,6 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
 import "./Header.css";
-import { Fade } from "react-awesome-reveal";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { greeting } from "../../portfolio.js";
 import SeoHeader from "../seoHeader/SeoHeader";
@@ -40,7 +39,8 @@ function Header() {
   }, [menuOpen]);
 
   return (
-    <Fade direction="down" duration={1000} triggerOnce>
+    <>
+      {/* Header hiện ngay, không chờ hiệu ứng Fade. */}
       <SeoHeader />
       <div>
         <header className="header">
@@ -85,7 +85,7 @@ function Header() {
           </nav>
         </header>
       </div>
-    </Fade>
+    </>
   );
 }
 
