@@ -1,5 +1,5 @@
 import React from "react";
-import ExperienceCard from "../../components/experienceCard/ExperienceCard.js";
+import ExperienceCard from "../../components/experienceCard/ExperienceCard";
 import "./ExperienceAccordion.css";
 
 // Tóm tắt: Accordion gom kinh nghiệm theo từng nhóm trong experience.sections (portfolio.js).

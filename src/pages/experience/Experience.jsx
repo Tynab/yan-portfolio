@@ -1,5 +1,5 @@
 import React from "react";
-import ExperienceAccordion from "../../containers/experienceAccordion/ExperienceAccordion.js";
+import ExperienceAccordion from "../../containers/experienceAccordion/ExperienceAccordion";
 import "./Experience.css";
 import { experience } from "../../portfolio.js";
 import { Fade } from "react-awesome-reveal";

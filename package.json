@@ -6,7 +6,7 @@
   "scripts": {
     "build": "vite build",
     "dev": "vite",
-    "lint": "eslint \"src/**/*.js\"",
+    "lint": "eslint \"src/**/*.{js,jsx}\"",
     "prepare": "husky",
     "preview": "vite preview",
     "test": "vitest run",
@@ -14,7 +14,7 @@
   },
   "lint-staged": {
     "package.json": "sort-package-json",
-    "*.{js,css,md}": "prettier --write"
+    "*.{js,jsx,css,md}": "prettier --write"
   },
   "overrides": {
     "flat-cache": {
