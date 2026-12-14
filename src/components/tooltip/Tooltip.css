@@ -1,4 +1,4 @@
-/* Tóm tắt: Style cho Tooltip — bong bóng nền tối có mũi tên, position: fixed (toạ độ do Tooltip.js tính) nên không bị overflow của section cắt. */
+/* Tóm tắt: Style cho Tooltip — bong bóng nền tối có mũi tên, position: fixed (toạ độ do Tooltip.jsx tính) nên không bị overflow của section cắt. */
 .tooltip-bubble {
   position: fixed;
   top: 0;

@@ -85,11 +85,13 @@ Thực hiện theo thứ tự, có snapshot rollback trước khi đụng DNS/ro
    curl -sS -I https://yamiannephilim.com/favicon.ico
    curl -sS -I https://yamiannephilim.com/manifest.json
    curl -sS -I https://yamiannephilim.com/robots.txt
+   curl -sS -I https://yamiannephilim.com/sitemap.xml
+   curl -sS -I https://yamiannephilim.com/projects
    ```
 
-   Kỳ vọng `200`, không có `Location` sang `portfolio`/GitHub, content-type đúng, `/favicon.ico` là file ICO thật.
+   Kỳ vọng `200`, không có `Location` sang `portfolio`/GitHub, content-type đúng, `/favicon.ico` là file ICO thật, `/projects` trả `index.html` (SPA fallback).
 
-7. Test browser các route `/#/home`, `/#/certifications`, `/#/experience`, `/#/projects`, `/#/contact`, reload, menu, animation; kiểm tra JSON-LD `Person.url` trong DOM (Helmet inject lúc runtime, curl không thấy).
+7. Test browser các route `/`, `/certifications`, `/experience`, `/projects`, `/contact` (mở thẳng URL và reload), link cũ `/#/projects` tự chuyển sang `/projects`, `/a/b` hiện trang 404 chứ không trắng trang, menu, animation; kiểm tra `<link rel="canonical">` đổi theo trang; kiểm tra JSON-LD `Person.url` trong DOM (Helmet inject lúc runtime, curl không thấy).
 8. Kiểm tra lại MX/SPF/DKIM/DMARC/Email Routing ngay sau attach. Nếu lỗi, rollback trước khi làm bước 5.
 
 ## 5. Redirect `www` và subdomain `wedding-card`
@@ -137,7 +139,7 @@ Repo đã ở trạng thái không còn Docker/Worker. Các thao tác **thủ c�
 - `index.html` chỉ chứa canonical/OG apex; không còn `portfolio.yamiannephilim.com`.
 - `public/og-image.png` hiển thị `yamiannephilim.com` (template `assets-src/og-image.html`).
 - `src/seo.test.js` xanh; `npm test` chạy 6 file: App, theme, Main, Header, Tooltip, seo.
-- Không có `_headers`, `_redirects`, `404.html` trong `public/` (Pages SPA fallback mặc định; thêm `404.html` sẽ phá fallback).
+- Không có `_headers`, `_redirects`, `404.html` trong `public/` (Pages SPA fallback mặc định; thêm `404.html` sẽ phá fallback — BrowserRouter cần fallback này để mở thẳng `/projects`).
 - Không có service worker.
 - Icon skill vẫn dùng `?v=skillAssetVersion`; bump khi đổi ảnh.
 

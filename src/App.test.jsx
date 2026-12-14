@@ -1,4 +1,4 @@
-// Tóm tắt: Smoke test — App render không lỗi (bọc đủ provider như index.js) và applyTheme gắn đúng CSS variable.
+// Tóm tắt: Smoke test — App render không lỗi (bọc đủ provider như index.jsx) và applyTheme gắn đúng CSS variable.
 import React from "react";
 import { render } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";

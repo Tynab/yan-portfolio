@@ -1,6 +1,6 @@
 # Tóm tắt: CI cho mọi push (main/develop) và pull request — kiểm tra asset, lint, format, test và build site
-# trên Node 22
-# (job chính, check bắt buộc) và test + build thêm trên Node 24. Action ghim theo commit SHA (Dependabot cập nhật) để tag bị dời không đổi được code chạy.
+# trên Node 22 (job chính), thêm test + build trên Node 24. Action ghim theo commit SHA (Dependabot cập nhật)
+# để tag bị dời không đổi được code chạy.
 # Đây là check bắt buộc trên main trước khi Cloudflare Pages deploy; workflow KHÔNG có secret và
 # chỉ chạy trên runner GitHub-hosted, nên an toàn với PR từ fork.
 name: CI
