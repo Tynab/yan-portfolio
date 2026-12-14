@@ -3,8 +3,9 @@ import "./Splash.css";
 import { Navigate } from "react-router-dom";
 import LoaderLogo from "../../components/Loader/LoaderLogo";
 import { seo } from "../../portfolio.js";
+import { markSplashShown } from "../../containers/splashState";
 
-// Thời lượng animation grow trong Splash.css; hết thời gian này mới chuyển sang /home.
+// Thời lượng animation grow trong Splash.css; hết thời gian này mới chuyển sang Home ("/").
 const SPLASH_DURATION_MS = 5500;
 
 // Người dùng bật "giảm chuyển động" thì bỏ qua splash (kiểm tra an toàn khi không có matchMedia, ví dụ jsdom).
@@ -35,13 +36,15 @@ function Splash({ theme }) {
 
   useEffect(() => {
     if (skip) return undefined;
-    // Hiện splash 5.5s rồi tự điều hướng sang /home.
+    // Hiện splash 5.5s rồi tự điều hướng sang Home.
     const id = setTimeout(() => setRedirect(true), SPLASH_DURATION_MS);
     return () => clearTimeout(id);
   }, [skip]);
 
   if (skip || redirect) {
-    return <Navigate to="/home" replace />;
+    // Đánh dấu đã hiện để "/" không chuyển ngược lại /splash.
+    markSplashShown();
+    return <Navigate to="/" replace />;
   }
 
   return <AnimatedSplash theme={theme} />;

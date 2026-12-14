@@ -1,4 +1,5 @@
-// Tóm tắt: Test router chính (HashRouter) — redirect "/" và "/education", trang 404, title từng trang.
+// Tóm tắt: Test router chính (BrowserRouter) — Home ở "/", redirect "/home" và "/education", trang 404,
+// title và canonical từng trang.
 import React from "react";
 import { render, screen, waitFor, cleanup } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
@@ -6,9 +7,9 @@ import Main from "./Main";
 import { chosenTheme } from "../theme";
 import { greeting, seo } from "../portfolio";
 
-// HashRouter đọc route từ window.location.hash nên phải đặt hash trước khi render.
-function renderAt(hash) {
-  window.location.hash = hash;
+// BrowserRouter đọc route từ window.location.pathname nên phải đổi URL trước khi render.
+function renderAt(path) {
+  window.history.replaceState(null, "", path);
   return render(
     <HelmetProvider>
       <Main theme={chosenTheme} />
@@ -19,7 +20,7 @@ function renderAt(hash) {
 beforeEach(() => {
   // jsdom chưa cài window.scrollTo (PageLayout cuộn lên đầu mỗi lần đổi trang).
   vi.spyOn(window, "scrollTo").mockImplementation(() => {});
-  // Giả lập "giảm chuyển động": nếu settings.isSplash được bật, Splash chuyển ngay sang /home thay vì chờ 5.5s
+  // Giả lập "giảm chuyển động": nếu settings.isSplash được bật, Splash chuyển ngay sang Home thay vì chờ 5.5s
   // ⇒ các kỳ vọng dưới đây đúng với cả hai giá trị của isSplash.
   window.matchMedia = (query) => ({
     matches: query.includes("reduce"),
@@ -39,31 +40,46 @@ afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
   delete window.matchMedia;
-  window.location.hash = "";
+  window.history.replaceState(null, "", "/");
 });
 
-test('"#/" chuyển sang /home và hiện tên ở h1', async () => {
-  renderAt("#/");
+const canonicalHref = () =>
+  document.head.querySelector('link[rel="canonical"]')?.getAttribute("href");
+
+test('"/" hiện Home với tên ở h1 và canonical là trang chủ', async () => {
+  renderAt("/");
   expect(
     await screen.findByRole("heading", { level: 1, name: greeting.title })
   ).toBeInTheDocument();
-  expect(window.location.hash).toBe("#/home");
+  expect(window.location.pathname).toBe("/");
   await waitFor(() => expect(document.title).toBe(seo.title));
+  await waitFor(() => expect(canonicalHref()).toBe(seo.og.url));
 });
 
-test('"#/education" (link cũ) chuyển sang /certifications', async () => {
-  renderAt("#/education");
+test('"/home" (link cũ) chuyển về "/"', async () => {
+  renderAt("/home");
+  expect(
+    await screen.findByRole("heading", { level: 1, name: greeting.title })
+  ).toBeInTheDocument();
+  expect(window.location.pathname).toBe("/");
+});
+
+test('"/education" (link cũ) chuyển sang /certifications', async () => {
+  renderAt("/education");
   expect(
     await screen.findByRole("heading", { level: 1, name: "Certifications" })
   ).toBeInTheDocument();
-  expect(window.location.hash).toBe("#/certifications");
+  expect(window.location.pathname).toBe("/certifications");
   await waitFor(() =>
     expect(document.title).toBe(`Certifications | ${seo.brand}`)
   );
+  await waitFor(() =>
+    expect(canonicalHref()).toBe(`${seo.og.url}certifications`)
+  );
 });
 
-test("path không tồn tại hiện trang 404", async () => {
-  renderAt("#/nope");
+test("path không tồn tại hiện trang 404 với noindex, không có canonical", async () => {
+  renderAt("/nope");
   expect(
     await screen.findByText(
       "Sorry, the page you're looking for doesn't exist or has been moved."
@@ -76,4 +92,11 @@ test("path không tồn tại hiện trang 404", async () => {
   await waitFor(() =>
     expect(document.title).toBe(`Page Not Found | ${seo.brand}`)
   );
+  await waitFor(() =>
+    expect(document.head.querySelector('meta[name="robots"]')).toHaveAttribute(
+      "content",
+      "noindex"
+    )
+  );
+  expect(canonicalHref()).toBeUndefined();
 });

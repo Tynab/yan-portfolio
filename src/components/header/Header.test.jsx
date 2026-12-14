@@ -16,7 +16,7 @@ function GoTo({ path }) {
   );
 }
 
-function renderHeader(path = "/home") {
+function renderHeader(path = "/") {
   return render(
     <HelmetProvider>
       <MemoryRouter initialEntries={[path]}>
@@ -43,13 +43,13 @@ test("Escape đóng menu đang mở và trả focus về nút menu", () => {
   expect(toggle).toHaveFocus();
 });
 
-test("chỉ một link có aria-current trên /home (logo không tính)", () => {
-  const { container } = renderHeader("/home");
+test('chỉ một link có aria-current trên "/" (logo không tính)', () => {
+  const { container } = renderHeader("/");
   const current = container.querySelectorAll('[aria-current="page"]');
   expect(current).toHaveLength(1);
   expect(current[0]).toHaveTextContent("Home");
-  // Logo luôn trỏ về /home chứ không phải /splash.
-  expect(container.querySelector(".logo")).toHaveAttribute("href", "/home");
+  // Logo luôn trỏ về Home ("/") chứ không phải /splash.
+  expect(container.querySelector(".logo")).toHaveAttribute("href", "/");
 });
 
 test("logo có aria-label rõ ràng và ẩn dấu ngoặc trang trí khỏi screen reader", () => {
@@ -57,7 +57,7 @@ test("logo có aria-label rõ ràng và ẩn dấu ngoặc trang trí khỏi scr
   const logo = screen.getByRole("link", {
     name: `${greeting.logo_name} – Home`,
   });
-  expect(logo).toHaveAttribute("href", "/home");
+  expect(logo).toHaveAttribute("href", "/");
   expect(logo).toBe(container.querySelector(".logo"));
   const hidden = logo.querySelectorAll('span[aria-hidden="true"]');
   expect(hidden).toHaveLength(2);

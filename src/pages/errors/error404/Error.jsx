@@ -9,7 +9,7 @@ import PageTitle from "../../../components/seoHeader/PageTitle";
 function Error() {
   return (
     <div className="error-main">
-      <PageTitle title="Page Not Found" />
+      <PageTitle title="Page Not Found" noindex />
       <div className="error-class">
         <Fade direction="up" duration={2000} triggerOnce>
           <h1>Oops! Page not found</h1>
@@ -20,7 +20,7 @@ function Error() {
           </p>
           <Link
             className="main-button"
-            to="/home"
+            to="/"
             style={{ display: "inline-flex" }}
           >
             Go Home

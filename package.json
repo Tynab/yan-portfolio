@@ -2,7 +2,7 @@
   "name": "YAN-Portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": ".",
+  "homepage": "/",
   "scripts": {
     "build": "vite build",
     "dev": "vite",

@@ -1,7 +1,8 @@
 import React, { lazy, Suspense } from "react";
-import { Navigate, Route, Routes, HashRouter } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import PageLayout from "../components/pageLayout/PageLayout";
 import { settings } from "../portfolio.js";
+import { hasShownSplash } from "./splashState";
 
 // Mỗi trang là một chunk riêng: vào Home không phải tải SVG/ảnh của các trang khác.
 const Home = lazy(() => import("../pages/home/HomeComponent"));
@@ -14,25 +15,30 @@ const Contact = lazy(() => import("../pages/contact/ContactComponent"));
 const Projects = lazy(() => import("../pages/projects/Projects"));
 const Error404 = lazy(() => import("../pages/errors/error404/Error"));
 
-// Tóm tắt: Router chính (react-router v7) — layout route giữ Header/TopButton cố định, các trang render qua <Outlet/>.
+// Khi bật splash, lần đầu vào "/" chuyển sang /splash; Splash xong thì quay lại "/" và hiện Home.
+function HomeEntry({ theme }) {
+  if (settings.isSplash && !hasShownSplash()) {
+    return <Navigate to="/splash" replace />;
+  }
+  return <Home theme={theme} />;
+}
+
+// Tóm tắt: Router chính (react-router v7, BrowserRouter — URL thật như /projects để từng trang được index).
+// Layout route giữ Header/TopButton cố định, các trang render qua <Outlet/>. Cloudflare Pages trả index.html
+// cho mọi path không có file (không có 404.html), nên mở thẳng /projects vẫn chạy.
 export default function Main({ theme }) {
   return (
-    <HashRouter>
+    <BrowserRouter>
       {/* Splash nằm ngoài layout route nên cần Suspense riêng khi được bật. */}
       <Suspense fallback={null}>
         <Routes>
           {settings.isSplash && (
             <Route path="/splash" element={<Splash theme={theme} />} />
           )}
-          {/* "/" chuyển sang /home (hoặc /splash) để menu đánh dấu đúng mục Home. */}
-          <Route
-            path="/"
-            element={
-              <Navigate to={settings.isSplash ? "/splash" : "/home"} replace />
-            }
-          />
           <Route element={<PageLayout />}>
-            <Route path="/home" element={<Home theme={theme} />} />
+            <Route path="/" element={<HomeEntry theme={theme} />} />
+            {/* Home nằm ở "/" (một URL canonical); giữ /home cũ bằng redirect. */}
+            <Route path="/home" element={<Navigate to="/" replace />} />
             <Route path="/experience" element={<Experience theme={theme} />} />
             <Route
               path="/certifications"
@@ -50,6 +56,6 @@ export default function Main({ theme }) {
           </Route>
         </Routes>
       </Suspense>
-    </HashRouter>
+    </BrowserRouter>
   );
 }

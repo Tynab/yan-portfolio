@@ -6,7 +6,7 @@ import { greeting } from "../../portfolio.js";
 import SeoHeader from "../seoHeader/SeoHeader";
 
 const navItems = [
-  { path: "/home", label: "Home" },
+  { path: "/", label: "Home" },
   { path: "/certifications", label: "Certifications" },
   { path: "/experience", label: "Experience" },
   { path: "/projects", label: "Projects" },
@@ -44,10 +44,10 @@ function Header() {
       <SeoHeader />
       <div>
         <header className="header">
-          {/* Link thường (không phải NavLink) để logo không bao giờ mang aria-current; luôn về /home.
+          {/* Link thường (không phải NavLink) để logo không bao giờ mang aria-current; luôn về Home ("/").
               aria-label đặt tên rõ ràng; hai dấu ngoặc chỉ để trang trí nên ẩn khỏi screen reader. */}
           <Link
-            to="/home"
+            to="/"
             className="logo"
             onClick={closeMenu}
             aria-label={`${greeting.logo_name} – Home`}
