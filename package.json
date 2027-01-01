@@ -29,12 +29,12 @@
     "react-awesome-reveal": "^4.3.1",
     "react-dom": "^18.3.1",
     "react-helmet-async": "^3.2.0",
-    "react-router-dom": "^7.18.7"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@eslint/js": "^9.39.5",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
@@ -42,12 +42,12 @@
     "eslint": "^9.39.5",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "husky": "^9.1.7",
     "jsdom": "^29.1.1",
     "lint-staged": "^16.4.0",
     "prettier": "^3.10.3",
-    "sort-package-json": "^4.1.0",
+    "sort-package-json": "^4.2.1",
     "vite": "^7.3.8",
     "vitest": "^5.1.2"
   },
